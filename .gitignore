@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+
+# dados de execucao
+leads*.csv
+body*.txt
+*.eml
+
+# jobs / logs do painel
+mass-mailer-jobs/
+
+# segredos
+.env
+config.local.php
+
+# editores / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

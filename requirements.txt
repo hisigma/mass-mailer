@@ -1,0 +1,2 @@
+# Sem dependencias externas: o envio usa apenas a biblioteca padrao do Python 3.11+
+# Para o servidor SMTP, veja SMTP_SETUP.md
